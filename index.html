@@ -34,6 +34,8 @@
         t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
       document.documentElement.classList.add('js', t);
+      // Read assist (larger text, high contrast), also before first paint.
+      try { if (localStorage.getItem('readAssist') === '1') document.documentElement.classList.add('read-assist'); } catch (e) {}
     })();
   </script>
 
@@ -173,8 +175,8 @@
     }
   ]
 }</script>
-  <script type="module" crossorigin src="/assets/index-B84tdNT5.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-CZPP6QzA.css">
+  <script type="module" crossorigin src="/assets/index-Ciaqyp-a.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B39-Xd3-.css">
 </head>
 
 <body>
@@ -238,7 +240,16 @@
       </li>
       </ol>
       <p><a href="/articles/">All posts</a></p>
-    </nav></div>
+    </nav>
+    <section data-prerender aria-label="About">
+      <h2>About</h2>
+      <p><strong>Bot lead &amp; AI engineer at Airbus Commercial.</strong> Two years on one team that does both BOT management and AI innovation; before that, software engineer on SFP+ at Airbus.</p>
+      <p>At Airbus, we build “BOTs” for problems that need more nuance than traditional app development: maturing requirements into BRDs and architecture documents, designing within export-control and data-classification limits, clearing data governance, sizing work to developer capacity, and steering delivery through mid-course changes.</p>
+      <p><em>No two businesses we serve are alike, and neither are their stakeholders: our portfolio spans teams across Airbus Commercial, each with its own processes, priorities and people to bring along.</em></p>
+      <p>On the AI side, our place inside Airbus lets us see internal businesses' pain points and potential up close, and turn them into enterprise-grade AI solutions. We manage our usage-billed GCP + Anthropic budget and enforce strict data-protection architecture and policies. My team has delivered substantial value for Airbus Commercial and engineering groups across the company.</p>
+      <h2>Contact</h2>
+      <p><a href="mailto:mayankcdee@outlook.com">mayankcdee@outlook.com</a></p>
+    </section></div>
 </body>
 
 </html>
